@@ -1,0 +1,7 @@
+[ISO 19135](https://www.iso.org/standard/54721.html) includes several figures outlining workflows dealing with aspects of vocabulary management. 
+
+![Basic submission workflow from ISO 19135](19135-basic-workflow.PNG)
+
+![Workflow involving evaluation by a control body from ISO 19135](19135-control-body-evaluation.PNG)
+
+![Appeal process from ISO 19135](19135-appeal-process.PNG)
