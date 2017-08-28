@@ -1,5 +1,3 @@
-Some principles: 
-
 ## What is a vocabulary? 
 
 A set of terms managed as a group. The members of the set will have common governance arrangement (i.e. a single owner and control body), and will usually be thematically related (e.g. units of measure; chemical substances; a list of catchments). 
